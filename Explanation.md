@@ -1,4 +1,3 @@
-# Explanation
 
 > ```Copyright (c) <year> <copyright holders>```
 >  
