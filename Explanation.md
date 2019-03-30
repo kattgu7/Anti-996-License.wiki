@@ -15,8 +15,8 @@
 
 
 
-[1] This has expanded the scope beyond merely employment and labor law
+<a name="footnote1">1</a>: This has expanded the scope beyond merely employment and labor law
 
-[2] Where the person was born or naturalized means the person’s nationally
+<a name="footnote2">2</a>: Where the person was born or naturalized means the person’s nationally
 
-[3] Core international labor standards have established the minimum requirements on labor protection which the participating members must comply with. 
+<a name="footnote3">3</a>: Core international labor standards have established the minimum requirements on labor protection which the participating members must comply with. 
