@@ -1,6 +1,6 @@
 # Explanation
 
-> Copyright (c) <year> <copyright holders>
+> ```Copyright (c) <year> <copyright holders>```
 >  
 > 996 License Version 1.0 (Draft)
 >  
