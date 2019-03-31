@@ -22,9 +22,10 @@
 
 <a name="footnote4">4</a>: Derivate work shall include modified work, which means you will need to get the license if you use any part of the code that has been created by another person, or recognizably derived from something created by another person.
 
-<a name="footnote5">5</a>: I did not specify the work time limit here because I think this part is included in the labor and employment law of most countries. I think these law professionals who draft the law know more about how to prevent those companies using the loopholes of law than us, so it is better just to say "comply with laws". Also, I use the term "relating to labor and employment" to expand the scope of protection, because other laws including the constitution may be related to labor and employment.
+<a name="footnote5">5</a>: I did not specify the work time limit here because I think this part is included in the labor and employment law of most countries. I think these law professionals who draft the law know more about how to prevent those companies from using the loopholes of law than us, so it is better just to say "comply with laws". Also, I use the term "relating to labor and employment" to expand the scope of protection, because other laws including the constitution may be related to labor and employment.
 
 <a name="footnote6">6</a>: Where the individual was born or naturalized basically means the person's nationality. This is to prevent situations like a US person who resides in China claiming that he should comply with Chinese law rather than US law.
+
 <a name="footnote7">7</a>: Same as the reason above, this is to prevent multinational organizations or companies from moving their business to area with the least labor protection. As long as their headquarters are in, for example, US, they have to comply with US labor laws.
 
 <a name="footnote8">8</a>: For places with no labor protection, I believe it is better just require the companies to comply with the core international labor standards because it is the most widely accepted standards in labor protection globally.
