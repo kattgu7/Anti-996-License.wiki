@@ -1,3 +1,4 @@
+Something to explain beforehand: I saw many people want to specify the work hour and compensation, for me, I do believe it is not a good option. First, the court can rule that the license is void at any time, because it is asking something beyond existing law, and only things protected by the law can be enforced (through police department or so ). Second, no company would be willing to accept such a strict standard. They are already not complying with the labor law right now, how can we expect them to accept something beyond labor law? So I think we should start from the minimum requirement and push for radical change piece by piece. Third, I do believe some people are willing to work overtime if they get fair compensation because personally, I'm a workaholic that never take rest during weekends. We cannot just require this group of people not to work overtime because it's their own choices. 
 
 > ```Copyright (c) <year> <copyright holders>```
 >  
