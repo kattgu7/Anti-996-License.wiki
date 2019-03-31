@@ -1,3 +1,3 @@
 International labour law is the body of rules spanning public and private international law which concern the rights and duties of employees, employers, trade unions and governments in regulating the workplace. The International Labour Organization and the World Trade Organization have been the main international bodies involved in reform labour markets.
 
-For more details, please check [International Labour Orginazation](ilo.org)
+For more details, please check [International Labour Orginazation](ilo.org).
