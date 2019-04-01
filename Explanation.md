@@ -18,24 +18,24 @@ Something to explain beforehand: I saw many people want to specify the work hour
 
 
 
-<a name="footnote1">1</a>: Drafted by Katt Gu, J.D., University of Illinois, College of Law; Ph.D. student in Informatics, University of Illinois, Urbana-Champaign; advised by Suji Yan, CEO of Dimension
+<a name="footnote1">1</a>: Drafted by Katt Gu, J.D., University of Illinois, College of Law; Ph.D. student in Informatics, University of Illinois, Urbana-Champaign; advised by Suji Yan, CEO of Dimension. 由Katt Gu，伊利诺伊大学法学院，法学博士；伊利诺伊大学厄巴纳香槟分校，信息学博士在撰写；由Suji Yan，Dimension CEO提供指导。
 
-<a name="footnote2">2</a>: The license is intended to be compatible with other commonly used licenses such as Apache, MIT, GPL or so.
+<a name="footnote2">2</a>: The license is intended to be compatible with other commonly used licenses such as Apache, MIT, GPL or so. 该许可证旨在与其他常用的许可证（如Apache、MIT、GPL等）相兼容。
 
-<a name="footnote3">3</a>: This part is adapted from the MIT license. 
+<a name="footnote3">3</a>: This part is adapted from the MIT license. 这部分改编自MIT许可证。
 
-<a name="footnote4">4</a>: Derivate work shall include modified work, which means you will need to get the license if you use any part of the code that has been created by another person, or recognizably derived from something created by another person.
+<a name="footnote4">4</a>: Derivate work shall include modified work, which means you will need to get the license if you use any part of the code that has been created by another person, or recognizably derived from something created by another person. 派生作品应包括修改过的作品，也就是说，如果您使用了由他人创建的代码的任何部分，或者使用了被认为是衍生自他人创建的代码的任何部分，则需要先取得许可。
 
-<a name="footnote5">5</a>: I did not specify the work time limit here because I think this part is included in the labor and employment law of most countries. I think these law professionals who draft the law know more about how to prevent those companies from using the loopholes of law than us, so it is better just to say "comply with laws". Also, I use the term "relating to labor and employment" to expand the scope of protection, because other laws including the constitution may be related to labor and employment.
+<a name="footnote5">5</a>: I did not specify the work time limit here because I think this part is included in the labor and employment law of most countries. I think these law professionals who draft the law know more about how to prevent those companies from using the loopholes of law than us, so it is better just to say "comply with laws". Also, I use the term "relating to labor and employment" to expand the scope of protection, because other laws including the constitution may be related to labor and employment. 在这里我没有写明工作时间限制之类的限制，因为我觉得这部分内容已经包含在大多数国家的劳动法中。这些起草法律的法律专业人士比我们更了解如何防止这些公司利用法律漏洞来作恶，所以最好的说法就是“遵守法律”。此外，这里使用了“与劳动和就业有关”一词来扩大保护范围，因为有许多其他法律可能与劳动和就业有关，例如宪法。
 
-<a name="footnote6">6</a>: Where the individual was born or naturalized basically means the person's nationality. This is to prevent situations like a US person who resides in China claiming that he should comply with Chinese law rather than US law.
+<a name="footnote6">6</a>: Where the individual was born or naturalized basically means the person's nationality. This is to prevent situations like a US person who resides in China claiming that he should comply with Chinese law rather than US law. 个人出生地或归化地指的是一个人的国籍。这是为了防止比如说，一个居住在中国的美国人声称他应该遵守中国的法律而不是美国的法律。
 
-<a name="footnote7">7</a>: Same as the reason above, this is to prevent multinational organizations or companies from moving their business to area with the least labor protection. As long as their headquarters are in, for example, US, they have to comply with US labor laws.
+<a name="footnote7">7</a>: Same as the reason above, this is to prevent multinational organizations or companies from moving their business to area with the least labor protection. As long as their headquarters are in, for example, US, they have to comply with US labor laws.与上述原因相同，这是为了防止跨国组织或公司将其业务转移到劳动保护最不严格的地区。如此一来，只要他们的总部在美国（即在美国经营），他们就必须遵守美国的劳动法。
 
-<a name="footnote8">8</a>: For places with no labor protection, I believe it is better just require the companies to comply with the core international labor standards because it is the most widely accepted standards in labor protection globally.
+<a name="footnote8">8</a>: For places with no labor protection, I believe it is better just require the companies to comply with the core international labor standards because it is the most widely accepted standards in labor protection globally.对于没有劳动保护法的地方，我认为最好的方式是要求公司遵守国际劳动标准的核心公约，因为这是在国际上最被广泛接受的劳动保护标准。
 
-<a name="footnote9">9</a>: This is to prevent the company from forcing or inducing its employees to sign a contract with terms saying that they are willing to work overtime with no compensation or so. I'm not sure if such kind of contract is recognized as valid in China, but I'm pretty sure it is recognized as valid in some countries.
+<a name="footnote9">9</a>: This is to prevent the company from forcing or inducing its employees to sign a contract with terms saying that they are willing to work overtime with no compensation or so. I'm not sure if such kind of contract is recognized as valid in China, but I'm pretty sure it is recognized as valid in some countries. 这是为了防止公司强迫或诱导员工签一些包含说，他们自愿无薪加班，任凭公司调遣的合同。我不确定这种合同在中国是否有效，但我觉得在一些国家这种合同是会被法院承认的。
 
-<a name="footnote10">10</a>: People should have right to report violations. This is an enforcement mechanism that cannot be restricted.
+<a name="footnote10">10</a>: People should have right to report violations. This is an enforcement mechanism that cannot be restricted. 我觉得员工应该有权举报违反许可证的规定的情况。这种保护机制也不应该收到公司的限制。
 
-<a name="footnote11">11</a>: This part is adapted from the MIT license.
+<a name="footnote11">11</a>: This part is adapted from the MIT license.这部分改编自MIT许可证。
