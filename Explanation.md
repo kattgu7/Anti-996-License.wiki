@@ -2,7 +2,7 @@ Something to explain beforehand: I saw many people want to specify the work hour
 
 > ```Copyright (c) <year> <copyright holders>```
 >  
-> 996 License Version 1.0 (Draft)<sup>[1](#footnote1)</sup> <sup>&</sup> <sup>[2](#footnote2)</sup>
+> Anti 996 License Version 1.0 (Draft)<sup>[1](#footnote1)</sup> <sup>&</sup> <sup>[2](#footnote2)</sup>
 >  
 > Permission is hereby granted to any individual or legal entity obtaining a copy of this licensed work (including the source code, documentation and/or related items, hereinafter collectively referred to as the "licensed work"), free of charge, to deal with the licensed work for any purpose, including without limitation, the rights to use, reproduce, prepare derivative works of,  distribute and sublicense the licensed work, subject to the following conditions:<sup>[3](#footnote3)</sup> 
 > 1. The individual or the legal entity must conspicuously display, without modification, this License on each redistributed or derivative copy of the Licensed Work.<sup>[4](#footnote4)</sup>
